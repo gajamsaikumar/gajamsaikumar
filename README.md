@@ -1,75 +1,100 @@
-# Hi, I'm Sai Kumar 
+# Hi, I'm Sai Kumar 👋
 
-Software Engineer with over 2 years of commercial experience developing Python backend applications, REST APIs, and database-driven systems.
+## Software Engineer
 
-MSc Computer Science graduate focused on backend engineering, AI-powered applications, and cloud-based software development.
+Software Engineer building applications, APIs, data-driven systems and cloud-based solutions using Python, SQL, FastAPI, AWS and Docker.
 
-I build AI-powered applications, backend services, and cloud-based solutions using Python, FastAPI, AWS, Docker, NLP, and Retrieval-Augmented Generation (RAG).
+My work spans software development, REST APIs, relational databases, automation, testing, debugging, deployment and AI-enabled applications.
 
-Featured Projects
+I have commercial engineering experience developing Python and SQL-based systems, including:
 
-• RAG Document Intelligence Platform
+- Automating recurring reporting workflows, eliminating 8+ hours of manual work per week
+- Optimising SQL and database interactions, improving data retrieval performance by approximately 25%
+- Developing and supporting REST APIs and business applications
+- Investigating application and data issues through debugging, logs and database queries
+- Working across testing, code reviews, technical documentation and Agile delivery
 
-• DocAware – AI Document Risk Analysis Platform
-
-• NLP Ticket Classification System (97.89% Accuracy)
-
-Core Technologies
-
-Python • FastAPI • SQL • AWS • Docker • REST APIs • LangChain • FAISS • NLP • CI/CD
-
-Current Focus
-
-Currently building AI-powered applications and backend systems while exploring cloud-native software development and modern AI workflows.
+I continue to build independent software projects involving APIs, cloud deployment, document processing, search, machine learning and retrieval-augmented generation.
 
 ---
 
 ## Featured Projects
 
-###  DocAware — AI Document Intelligence Platform
-AI-powered document analysis platform for semantic retrieval, clause analysis, risk detection, and conversational querying.
+### 🔹 DocAware — Document Intelligence & Risk Analysis Platform
 
-**Stack:** Python, Streamlit, Mistral AI, Sentence Transformers, OCR, Docker
+Document analysis application supporting PDF, DOCX and TXT processing, OCR, semantic retrieval, contextual Q&A and evidence-based risk analysis.
 
----
+Built reliability controls including page-level traceability, supporting evidence, deterministic validation and fallback behaviour.
 
-###  RAG Document Search Platform
-Secure semantic search and conversational document intelligence platform with authentication, OCR, and fast contextual retrieval.
+**Stack:** Python, FastAPI, Sentence Transformers, OCR, RAG, Docker
 
-**Stack:** Python, FastAPI, JWT Auth, LangChain, FAISS, OpenAI, Gemini, Docker
+[View Project](https://github.com/gajamsaikumar/DocAware)
 
 ---
 
-###  NLP Ticket Classification System
-Machine learning pipeline for automated support ticket classification achieving **97.8% accuracy**.
+### 🔹 RAG Document Intelligence Platform
 
-**Stack:** Python, scikit-learn, NLTK, TF-IDF, XGBoost
+Document intelligence platform supporting authentication, document ingestion, semantic retrieval, document comparison and conversational querying.
+
+Developed backend APIs with FastAPI, implemented vector retrieval workflows and containerised the application for deployment.
+
+**Stack:** Python, FastAPI, LangChain, FAISS, REST APIs, Docker, AWS
+
+[View Project](https://github.com/gajamsaikumar/rag-document-intelligence-platform)
 
 ---
 
-###  AI Travel Planner
-LLM-powered travel planning application for personalised itinerary generation and interactive discovery.
+### 🔹 NLP Ticket Classification System
+
+End-to-end machine learning system for automated support ticket classification using more than 10,000 records.
+
+Performed preprocessing, feature engineering and comparative model evaluation, achieving **97.89% classification accuracy**.
+
+**Stack:** Python, scikit-learn, NLTK, TF-IDF, XGBoost, Flask
+
+[View Project](https://github.com/gajamsaikumar/nlp-ticket-classification)
+
+---
+
+### 🔹 AI Travel Planner
+
+Travel planning application for personalised itinerary generation, destination recommendations and interactive travel discovery.
 
 **Stack:** React, TypeScript, Gemini AI, Firebase, Google Maps API
+
+[View Project](https://github.com/gajamsaikumar/ai-travel-planner)
 
 ---
 
 ## Tech Stack
 
-**Languages:** Python • SQL • JavaScript • TypeScript • Java  
+### Languages
+Python • SQL • JavaScript • TypeScript • Java
 
-**Backend:** FastAPI • Flask • REST APIs • PostgreSQL • MySQL  
+### Software & APIs
+FastAPI • Flask • REST APIs • Object-Oriented Programming
 
-**Frontend:** React • TypeScript • Tailwind CSS  
+### Databases
+PostgreSQL • MySQL • SQL Query Optimisation
 
-**AI / ML:** RAG • LangChain • NLP • FAISS • Sentence Transformers • scikit-learn • XGBoost • Prompt Engineering  
+### Cloud & DevOps
+AWS • Docker • GitHub Actions • CI/CD • Linux • Git
 
-**Cloud / DevOps:** AWS • Docker • Kubernetes • GitHub Actions • Firebase  
+### AI / Machine Learning
+Machine Learning • NLP • RAG • LangChain • FAISS • Sentence Transformers • scikit-learn • XGBoost
 
-**Monitoring / Tooling:** Prometheus • ELK Stack • Linux • Git • pytest  
+---
+
+## What I'm Working On
+
+Currently building and improving software systems involving Python, APIs, databases, cloud deployment, document processing and intelligent search.
+
+My focus is on writing reliable, maintainable software and strengthening my experience across software design, testing, deployment and production-oriented engineering.
 
 ---
 
 ## Connect
 
-🔗 LinkedIn: https://www.linkedin.com/in/sai-g-kumar  
+💼 [LinkedIn](https://www.linkedin.com/in/sai-g-kumar)
+
+💻 [GitHub](https://github.com/gajamsaikumar)
